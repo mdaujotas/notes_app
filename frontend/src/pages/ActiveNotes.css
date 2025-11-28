@@ -1,0 +1,160 @@
+.notes-page {
+  width: 100%;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.notes-content {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.notes-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.tag-filter-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+}
+
+.filter-title {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #444;
+  font-weight: 600;
+}
+
+.tag-pills-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.tag-pills-vertical .tag-pill {
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e0e0e0;
+  background-color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #444;
+}
+
+.tag-pills-vertical .tag-pill:hover {
+  border-color: #646cff;
+  background-color: #f0f0ff;
+  transform: translateX(-2px);
+  box-shadow: -2px 2px 8px rgba(100, 108, 255, 0.2);
+}
+
+.tag-pills-vertical .tag-pill.active {
+  background-color: #646cff;
+  border-color: #646cff;
+  color: white;
+  box-shadow: -2px 2px 8px rgba(100, 108, 255, 0.3);
+}
+
+.tag-pills-vertical .tag-pill.active:hover {
+  background-color: #535bf2;
+  border-color: #535bf2;
+}
+
+.btn-primary {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #535bf2;
+}
+
+.btn-clear-filter {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-clear-filter:hover {
+  background-color: #ff5252;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.empty-state p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 968px) {
+  .notes-content {
+    flex-direction: column-reverse;
+  }
+
+  .tag-filter-sidebar {
+    width: 100%;
+    position: static;
+  }
+
+  .tag-pills-vertical {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .tag-pills-vertical .tag-pill {
+    width: auto;
+    flex: 0 1 auto;
+  }
+
+  .tag-pills-vertical .tag-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(100, 108, 255, 0.2);
+  }
+}
